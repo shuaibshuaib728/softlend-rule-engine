@@ -1,0 +1,15 @@
+{
+  "customer_id": "C001",
+  "credit_utilisation_pct": 87,
+  "missed_payments_12m": 2,
+  "written_off_accounts": 0,
+  "credit_age_months": 14,
+  "hard_enquiries_6m": 2,
+  "age": 29,
+  "cibil_score": 620,
+  "monthly_income": 60000,
+  "existing_emis": 15000,
+  "foir":0.25,
+  "requested_amount": 400000,
+  "employment_type": "salaried"
+}
